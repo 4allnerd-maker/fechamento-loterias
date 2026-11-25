@@ -1,10 +1,10 @@
 {
-  "geradoEm": "2026-11-24T12:51:08.704Z",
+  "geradoEm": "2026-11-25T11:38:21.455Z",
   "jogos": {
     "lotofacil": {
-      "ultimoConcurso": 3836,
-      "data": "23/11/2026",
-      "totalSalvo": 1083
+      "ultimoConcurso": 3837,
+      "data": "24/11/2026",
+      "totalSalvo": 1084
     },
     "lotomania": {
       "ultimoConcurso": 3002,
@@ -12,9 +12,9 @@
       "totalSalvo": 1044
     },
     "megasena": {
-      "ultimoConcurso": 3089,
-      "data": "22/11/2026",
-      "totalSalvo": 1049
+      "ultimoConcurso": 3090,
+      "data": "24/11/2026",
+      "totalSalvo": 1050
     },
     "quina": {
       "ultimoConcurso": 7172,
